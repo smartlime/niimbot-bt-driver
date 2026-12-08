@@ -1,0 +1,5 @@
+module PrintRaster [system] {
+    header "bridge.h"
+    link "cups"
+    export *
+}

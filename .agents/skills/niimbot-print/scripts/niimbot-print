@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+project=$(CDPATH= cd -- "$(dirname "$0")/../../../.." && pwd)
+helper="$project/build/Niimbot BT Driver.app/Contents/Helpers/niimbot-print"
+if [ ! -x "$helper" ]; then
+    printf 'Build Niimbot BT Driver first: %s/build.sh\n' "$project" >&2
+    exit 1
+fi
+exec "$helper" "$@"

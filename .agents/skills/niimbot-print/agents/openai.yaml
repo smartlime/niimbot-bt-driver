@@ -1,0 +1,6 @@
+interface:
+  display_name: "Niimbot Print"
+  short_description: "Preview and print labels on a Niimbot B1 Pro"
+
+policy:
+  allow_implicit_invocation: false
